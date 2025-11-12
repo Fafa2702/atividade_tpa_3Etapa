@@ -45,4 +45,10 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+   // Relacionamento: Um usuário tem muitas tarefas
+    public function tasks()
+    {
+        return $this->hasMany(Task::class);
+    }
+
 }
